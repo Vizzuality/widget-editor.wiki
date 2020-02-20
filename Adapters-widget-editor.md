@@ -50,6 +50,30 @@ class MyAdapter implements Adapter {
 }
 ```
 
+### Optional, Control what you want the user to modify, have access to 
+
+```typescript
+import { Adapter, WidgetEditor } from "@packages/types";
+
+class MyAdapter implements Adapter {
+  allowedCharts: WidgetEditor.AllowedCharts = ['pie', 'bar', 'scatter'],
+  disableOptions: WidgetEditor.DisableOptions = ['change-theme', 'advanced-editor', 'map', 'table-view']
+}
+```
+
+#### Charts we support are (all enabled by default): 
+
+* pie
+* bar
+* scatter
+
+#### Options you can disable (all enabled by default)
+
+* map (this disables the map view in the editor
+* change-theme (if you don't want to allow users to modify the theme) 
+* advanced-editor (if you don't want users to modify the vega schema themself)
+* table-view (disables the table view) 
+
 ### Optional, pass custom styles to graphs
 
 Sometimes you want to match your graph styles with your brand. You can pass custom default graph styles, but remember, the user can override these with their custom styles within the editor.
