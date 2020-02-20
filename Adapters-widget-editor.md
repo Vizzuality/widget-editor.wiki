@@ -74,6 +74,24 @@ class MyAdapter implements Adapter {
 * advanced-editor (if you don't want users to modify the vega schema themself)
 * table-view (disables the table view) 
 
+### Extend exsisting adapter
+
+We currently have a default adapter `RwAdapter` if you want to use it but control options you can simply extend it like this: 
+
+```typescript
+import { Adapter, WidgetEditor } from "@packages/types";
+import { RwAdapter } from "@adapters/rw-adapter";
+
+class MyAdapter implements Adapter extends RwAdapter {
+  // We will inherit all api call logic by default
+  // here you can modify options or set your default chart themes as you please 
+  allowedCharts: WidgetEditor.AllowedCharts = ['pie', 'bar', 'scatter'],
+  disableOptions: WidgetEditor.DisableOptions = ['change-theme', 'advanced-editor', 'map', 'table-view'],
+  enviroment: 'staging'
+}
+```
+
+
 ### Optional, pass custom styles to graphs
 
 Sometimes you want to match your graph styles with your brand. You can pass custom default graph styles, but remember, the user can override these with their custom styles within the editor.
