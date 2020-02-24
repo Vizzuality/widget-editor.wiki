@@ -2,4 +2,5 @@ This is the place for any information regarding the widget editor. If you want t
 
 ## Jump to a specific topic
 
-1. [Creating your own Adapters](https://github.com/Vizzuality/widget-editor/wiki/Adapters-widget-editor)
+1. [Widget editor data flow](https://github.com/Vizzuality/widget-editor/wiki/Widget-Editor-data-flow)
+2. [Creating your own Adapters](https://github.com/Vizzuality/widget-editor/wiki/Adapters-widget-editor)
