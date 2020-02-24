@@ -2,7 +2,7 @@ The widget editor utilizes redux and redux sagas for data flow. Below you can se
 
 ### Store structure
 
-Current store structure for the widget editor, each node has a specific purpose and we try to keep the node footprint small, and all of the nodes have a specific purpose. There is only one node that gets modified by user input `configuration` everything else in the store is managed by our `@core` services. 
+Current store structure for the widget editor, each node has a specific purpose and we try to keep the node footprint small. There is only one node that gets modified by user input `configuration` everything else in the store is managed by our `@core` services. 
 
 #### Store nodes
 
