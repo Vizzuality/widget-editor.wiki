@@ -30,9 +30,9 @@ is responsible for setting the initial state of the editor itself. It will wait 
 
 is responsible for managing the state of the widget editor and keep the `chart` & `chartData` in sync. 
 
-1. It will wait for an initial render event called `DATA_FLOW_VISUALISATION_READY` before rendering the chart using the `VegaService`. 
-2. When anything gets modified within the editor `patchConfiguration` gets called. We will perform what we call state sync using the `stateProxy` that will check if anything was really updated and perform any necessary updates using the `VegaService` 
-
+1. It will wait for an initial render event called `DATA_FLOW_VISUALISATION_READY` before rendering the chart, this is because we need initial data like `dataset` and `widget` to know how to display our visualizations. Within this saga, we are using a `VegaService` that translates the state of the store to a `vega schema`.
+ 
+2. When anything gets modified within the editor `patchConfiguration` gets called. We will perform what we call state sync using the `stateProxy(explained below)` that will check if anything was really updated and perform any necessary updates using the `VegaService`.  
 
 #### `@packages/core/services/data`
 
@@ -43,8 +43,7 @@ This service is utilizing the provided `Adapter` read more about adapters [here]
  
 #### `@packages/core/services/state-proxy`
 
-Only has one task, verify that the `patchConfiguration` event actually updated something in our store, if it has updated it will request new data and return its payload. It will also format the SQL query for your widget data based on store values using the `@core/services -> filters service`. 
-
+Only has one task, verify that the `patchConfiguration` event actually updated something in our store, if it has updated it will request new data and return its payload. It will also format the SQL query for your widget data based on store values using the `@core/services -> filters service` for you. 
 
 ## Data flow schema 
 
