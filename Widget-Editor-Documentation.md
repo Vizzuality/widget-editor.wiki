@@ -1,0 +1,5 @@
+This is the place for any information regarding the widget editor. If you want to write your own Adapters or simply just understand how the editor works this is the place! 
+
+## Jump to a specific topic
+
+1. [Creating your own Adapters](https://github.com/Vizzuality/widget-editor/wiki/Adapters-widget-editor)
