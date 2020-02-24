@@ -1,5 +1,3 @@
-## Adapter Documentation
-
 If you want to configure the widget editor as you please, you can do so with the help of an `Adapter`. 
 
 Jump to a specific section
