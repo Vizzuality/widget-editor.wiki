@@ -2,7 +2,8 @@ Filters are independent of the `Adapters` and the adapter needs to handle how to
 
 There are a few different types of filters, each of the filters have: 
 
-1. `indicator` what type of field are we filtering on
+1. `indicator` what type of filter are we applying? example `limit`
+   - Each filter has a unique indicator that we will later use to serialize these filters within the `adapters`.  
 2. `values` can be a type of Array, Int, String
 4. `type` type of filter.
 5. `min`, `max` (Int) optional. 
