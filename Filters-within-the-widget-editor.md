@@ -8,6 +8,36 @@ There are a few different types of filters, each of the filters have:
 5. `min`, `max` (Int) optional. 
 6. `notNull` (Boolean) optional. indicates if the value can be null 
 
+## Available filters 
+
+```javascript
+
+export const FILTERS = [
+  {
+    indicator: '',
+    values: [0, 100],
+    type: 'range',
+    notNull: true,
+    max: 500,
+    min: 0
+  },
+  {
+    indicator: '',
+    values: 0,
+    type: 'value',
+    notNull: true,
+    max: 500,
+    min: 0
+  },
+  {
+    indicator: '',
+    values: [],
+    type: 'columns'
+  }
+]
+
+```
+
 ## Value Filter
 
 Filters columns by value eq: `WHERE X = Y`
@@ -38,7 +68,7 @@ Filters columns by range eq: `WHERE X >= Y OR X <= Y`
 }
 ```
 
-## Values Filter
+## Columns Filter
 
 Filters by columns/values eq: `SELECT col1,col2 FROM X`
 
@@ -46,7 +76,7 @@ Filters by columns/values eq: `SELECT col1,col2 FROM X`
 {
   indicator: String,
   values: [String]
-  type: 'values',
+  type: 'columns',
   notNull: Boolean,
   max: Int
   min: Int
@@ -72,3 +102,30 @@ filters: {
 'WidgetEditor/FILTERS/setFilters'
 ```
 
+## Example Limit filter
+
+```
+const limit = {
+ indicator: 'limit',
+ values: 0,
+ type: 'value',
+ notNull: true,
+ max: 500,
+ min: 0
+}
+
+setFilters('limit', { values: X });
+```
+
+## Example Adapter implementation (TBD)
+
+```
+
+class RwAdapter {
+ ...(methods)
+ onFilterUpdate(filters) {
+   // Serialize filters for RW API
+ }
+}
+
+```
