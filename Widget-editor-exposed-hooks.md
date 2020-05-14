@@ -1,5 +1,6 @@
 The editor exposes some useful hooks for you to implement in your app. This is useful if you want to have a more programmatic integration within your app. 
 
+> Available from version `2.1.1`
 
 ## The `getEditorState` hook
 
