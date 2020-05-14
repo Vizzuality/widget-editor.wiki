@@ -3,7 +3,7 @@ The editor exposes some useful hooks for you to implement in your app. This is u
 
 ## The `getEditorState` hook
 
-This hook gives you the editors state and also a serialized payload based on your adapter. 
+This hook gives you the editors state and also a serialized payload based on your adapter. This hook keeps its internal cache, so you don't have to worry about `state`. Whenever this hook gets called it will be the latest state of the editor.
 
 ### Example usage
 
