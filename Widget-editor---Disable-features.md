@@ -26,3 +26,19 @@ The example below disables the theme selection option.
    disable={['theme-selection']}
 />
 ```
+
+### Disable save/info or both
+
+The editor has two properties where you can disable these button interactions. They are not part of the disable prop as they are not considered "features" 
+
+### Example
+
+The example below disables both the info button and the save button.
+
+```jsx
+<WidgetEditor
+  enableInfo={false}
+  enableSave={false}
+/>
+```
+
