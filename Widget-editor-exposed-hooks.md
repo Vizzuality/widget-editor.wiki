@@ -21,6 +21,22 @@ When `getEditorState` gets called, you will receive an object with:
 1. `payload`, this is using your adapter to serialize the editor state into the desired API payload that you then can input into a save widget call.
 2. `editorState`, this is the entire state of the editor without any serialization. 
 
+## The `ModifyEditorState` hook
+
+This hooks makes it possible to modify current configuration within the editor programatically. This will modify the configuration node within the editor store. It takes an object, it can be anything you like, but remember if you add custom properties, you need to reflect that within your adapter. 
+
+This hooks returns a void, and internally just calls a dispatch to update the configuration. Internal sagas will determine if an update to the UI is necessary. This hooks is considered dum and does not validate what you send into the editor. Its up to you to make sure the data is represented correctly.  
+
+### Example usage
+
+```javascript
+import { ModifyEditorState } from "@widget-editor/widget-editor";
+
+function modifyTitle(title) {
+ ModifyEditorState({ title }); // Calls dispatch similar to when users modify title within the editor input.
+}
+```
+
 ## The `AdapterModifier` hook
 
 This will modify any default properties available in the adapter, it takes an `adapter` and an `object` as a second param with whatever property you want to modify in the current adapter. If a property does not exist it will throw a `property not found` error.
