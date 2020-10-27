@@ -8,6 +8,10 @@ Understand how widgets work, this topic is usefull if you want to create custom 
 
 [Widget spec](https://github.com/Vizzuality/widget-editor/wiki/Widgets'-specification)
 
+### Working with the renderer
+
+[renderer](https://github.com/Vizzuality/widget-editor/wiki/Initializing-the-renderer)
+
 ### Widget editor data flow
 
 Understand how data flows in the widget editor
