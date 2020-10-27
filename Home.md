@@ -30,3 +30,7 @@ Disable/enable features, access editor state or any developer specific feature i
 
 1. [Handle editor functionality](https://github.com/Vizzuality/widget-editor/wiki/Widget-editor---Disable-features)
 2. [Editor hooks, state access](https://github.com/Vizzuality/widget-editor/wiki/Widget-editor-exposed-hooks)
+
+### Deployment
+
+Deployment instructions can be found [here](https://github.com/Vizzuality/widget-editor/wiki/Deployment)
