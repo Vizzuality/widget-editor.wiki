@@ -4,12 +4,12 @@ The widget-editor has been engineered in a way so that the core and applications
 
 ## Requirements
 
-Though the other parts of the widget-editor don't know anything about the adapters' implementation, the editor has been built with the [RW API](https://resource-watch.github.io/doc-api/) in mind. This means it will be easier to create another adapter if the data structure is similar.
+Though the other parts of the widget-editor don't know anything about the adapters' implementation, the editor has been built with the [Resource Watch API](https://resource-watch.github.io/doc-api/) in mind. This means it will be easier to create another adapter if the data structure is similar.
 
 The entities the editor manages are:
 - **Datasets** that own metadata about the fields and information about the SQL table
 - **Fields** that correspond to the SQL table's columns and that can have aliases and descriptions
-- **Layers** that follow closely the RW specification
+- **Layers** that follow closely the Resource Watch's specification
 - **Widgets** that are attached to a single dataset
 - **Areas** that are shapes that can be used as filters
 
@@ -23,31 +23,10 @@ Finally, and even if the adapter does not make any request to an external server
 
 Every adapter should extend the [public adapter interface](https://github.com/Vizzuality/widget-editor/blob/develop/src/packages/types/src/adapter.ts). If you open the file, you will see all the methods that need to be implemented, as well as a description for each of them.
 
-If you want to see an example of implementation, head over to the [RW Adapter's code](https://github.com/Vizzuality/widget-editor/blob/develop/src/adapters/rw-adapter/src/index.ts).
+If you want to see an example of implementation, head over to the [Resource Watch Adapter's code](https://github.com/Vizzuality/widget-editor/blob/develop/src/adapters/rw-adapter/src/index.ts).
 
 ## Customization in the host app
 
 The adapter may contain hard-coded variables such as an endpoint where the requests to get datasets are made, or a variable that contains the user's token necessary to retrieve their custom areas (for the `getUserAreas` method).
 
-When a developer integrates the widget-editor in their host app, they may want to overwrite those variables with specific values. In that case, the adapter's `extendProperties` method will be executed.
-
-The developer won't have to call it manually though. Instead, they will use the `AdapterModifier` helper provided by the `@widget-editor/widget-editor` package:
-
-```tsx
-import RwAdapter from '@widget-editor/rw-adapter';
-
-import WidgetEditor, { AdapterModifier } from '@widget-editor/widget-editor';
-
-// Here the developer would overwrite environment variables. The adapter is free to restrict which variables can be modified.
-const customProperties = {
-  endpoint: 'https://another-api.com',
-  token: 'Bearer XXX',
-};
-
-// It's better to create the adapter outside of the render function so it is stable
-const CustomRwAdapter = AdapterModifier(RwAdapter, customProperties);
-
-const App = () => <WidgetEditor adapter={CustomRwAdapter} />;
-
-export default App;
-```
+When a developer integrates the widget-editor in their host app, they may want to overwrite those variables with specific values. In that case, the adapter's `extendProperties` method will be executed. The developer won't have to call it manually though. Instead, they will use the `AdapterModifier` helper provided by the `@widget-editor/widget-editor` package. See the [Adapter's customization section](https://github.com/Vizzuality/widget-editor/wiki/Widget-editor#Adapter's-customization) of the widget-editor page to get more information.
