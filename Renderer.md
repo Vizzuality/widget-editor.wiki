@@ -56,5 +56,6 @@ Below is the list of props the `Renderer` component accepts:
 Name | Mandatory | Default value | Description
 -----|-----------|---------------|------------
 `adapter: `[`Adapter`](https://github.com/Vizzuality/widget-editor/blob/develop/src/packages/types/src/adapter.ts) | Yes | − | The adapter is an essential part of the Renderer.
+`widgetConfig: `[`widgetConfig`](https://github.com/Vizzuality/widget-editor/blob/develop/src/packages/types/src/widget.ts#L94-L124) | Yes | − | The `widgetConfig` object of the widget.
 `thumbnail: boolean` | No | `false` | For charts widgets only. It removes some elements of the visualization such as the tooltip and axes in order to generate a thumbnail.
 `interactionEnabled: boolean` | No | `true` | For map widgets only. When set to `false`, the map can't be panned, dragged or zoomed.
