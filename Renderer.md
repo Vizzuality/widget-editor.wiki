@@ -11,32 +11,14 @@ Though the chart widgets could be potentially rendered directly with the [Vega r
 
 As the widget-editor, the Renderer needs an adapter. In this example, we'll use the [Resource Watch one](https://github.com/Vizzuality/widget-editor/wiki/Resource-Watch's-adapter).
 
-Please note it needs a [React](https://reactjs.org/) and [Redux](https://redux.js.org/) environment.
+Please note it needs a [React](https://reactjs.org/) environment.
 
 The first step is to install the dependencies:
 ```bash
-yarn add @widget-editor/widget-editor @widget-editor/renderer @widget-editor/rw-adapter
+yarn add @widget-editor/renderer @widget-editor/rw-adapter
 ```
 
-Then hook the editor to your Redux setup:
-```js
-import { createStore, combineReducers, applyMiddleware } from 'redux';
-import { reducers, middleware, sagas } from '@widget-editor/widget-editor';
-
-const initStore = (initialState = {}) => {
-  const appReducers = combineReducers({
-    ...reducers,
-  });
-
-  const store = createStore(appReducers, initialState, applyMiddleware(middleware));
-
-  middleware.run(sagas);
-
-  return { store };
-};
-```
-
-Finally, render the widget:
+The second, to render the widget:
 ```jsx
 import Renderer from '@widget-editor/renderer';
 import RwAdapter from '@widget-editor/rw-adapter';
