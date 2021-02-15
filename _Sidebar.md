@@ -4,6 +4,7 @@
   * [Resource Watch's adapter](https://github.com/Vizzuality/widget-editor/wiki/Resource-Watch's-adapter)
 * User documentation
   * [Presentation](https://github.com/Vizzuality/widget-editor/wiki/Presentation)
+  * [Advanced mode](https://github.com/Vizzuality/widget-editor/wiki/Advanced-mode)
 * Developer documentation
   * [Contributing](https://github.com/Vizzuality/widget-editor/wiki/Contributing)
   * [Architecture](https://github.com/Vizzuality/widget-editor/wiki/Architecture)
