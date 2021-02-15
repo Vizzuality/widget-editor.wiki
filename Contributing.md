@@ -2,7 +2,6 @@ If you wish to contribute to the widget-editor, please have a read at this guide
 
 ## Table of content
 
-- [Table of content](#table-of-content)
 - [Installation](#installation)
 - [Setting up your environment](#setting-up-your-environment)
 - [Adding dependencies](#adding-dependencies)
