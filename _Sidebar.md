@@ -6,6 +6,7 @@
   * [Presentation](https://github.com/Vizzuality/widget-editor/wiki/Presentation)
   * [Your first widget](https://github.com/Vizzuality/widget-editor/wiki/Your-first-widget)
   * [Customization](https://github.com/Vizzuality/widget-editor/wiki/Customization)
+  * [Advanced settings](https://github.com/Vizzuality/widget-editor/wiki/Advanced-settings)
   * [Advanced mode](https://github.com/Vizzuality/widget-editor/wiki/Advanced-mode)
 * Developer documentation
   * [Contributing](https://github.com/Vizzuality/widget-editor/wiki/Contributing)
