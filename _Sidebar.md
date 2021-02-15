@@ -8,6 +8,7 @@
   * [Customization](https://github.com/Vizzuality/widget-editor/wiki/Customization)
   * [Advanced settings](https://github.com/Vizzuality/widget-editor/wiki/Advanced-settings)
   * [Advanced mode](https://github.com/Vizzuality/widget-editor/wiki/Advanced-mode)
+  * [Troubleshooting](https://github.com/Vizzuality/widget-editor/wiki/Troubleshooting)
 * Developer documentation
   * [Contributing](https://github.com/Vizzuality/widget-editor/wiki/Contributing)
   * [Architecture](https://github.com/Vizzuality/widget-editor/wiki/Architecture)
