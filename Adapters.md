@@ -2,6 +2,12 @@ Adapters have a central place in the widget-editor: they are in charge of all th
 
 The widget-editor has been engineered in a way so that the core and applications are agnostic to the data handling. It's the adapters' responsibility to retrieve and provide data in the format that is expected. This also means that the widget-editor could potentially work with any source of data, provided that they are compatible with a few requirements.
 
+## Table of content
+
+- [Requirements](#requirements)
+- [Minimal implementation](#minimal-implementation)
+- [Customization in the host app](#customization-in-the-host-app)
+
 ## Requirements
 
 Though the other parts of the widget-editor don't know anything about the adapters' implementation, the editor has been built with the [Resource Watch API](https://resource-watch.github.io/doc-api/) in mind. This means it will be easier to create another adapter if the data structure is similar.

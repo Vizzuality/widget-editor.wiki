@@ -10,6 +10,16 @@ When used in its interactive mode to create charts, the editor outputs a JSON th
 
 When used in its advanced mode, the user may create a widget from scratch or start with the output of the editor. That's the reason why it is important to understand these custom formats.
 
+## Table of content
+
+- [Why custom formats?](#why-custom-formats)
+- [Legend specification](#legend-specification)
+- [Tooltip specification](#tooltip-specification)
+- [Other custom properties](#other-custom-properties)
+  - [`config` property](#config-property)
+  - [`we_meta` property](#we_meta-property)
+  - [`paramsConfig` property](#paramsconfig-property)
+
 ## Why custom formats?
 
 On one side, there is the legend. Vega is perfectly able to render a legend, as [many examples](https://vega.github.io/vega/examples/interactive-legend/) can demonstrate. The catch though is that its styles are very limited. For this reason, we decided it would be preferable to part from Vega's way of doing it, and create our own format instead.
