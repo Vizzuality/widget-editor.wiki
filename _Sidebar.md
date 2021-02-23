@@ -17,3 +17,4 @@
   * [Widgets' specification](https://github.com/Vizzuality/widget-editor/wiki/Widgets'-specification)
   * [Filters](https://github.com/Vizzuality/widget-editor/wiki/Filters)
   * [Migration tool](https://github.com/Vizzuality/widget-editor/wiki/Migration-tool)
+  * [Test coverage](https://github.com/Vizzuality/widget-editor/wiki/Test-coverage)
